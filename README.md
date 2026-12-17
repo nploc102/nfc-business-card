@@ -22,7 +22,3 @@ This is a NFC card designed in KiCad, it shows my information, such as name and 
 
 # Built with
 - KiCad
-=======
-# nfc-business-card
-A NFC business card designed with KiCad
->>>>>>> 3e584cebb5ea705146c13b4c3fa7f2924acfb054
